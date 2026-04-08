@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detalhe</title>
+</head>
+<body>
+
+<h1>Detalhes do imóvel</h1>
+
+<p id="info"></p>
+
+<script>
+let params = new URLSearchParams(window.location.search);
+let imovel = params.get("imovel");
+
+document.getElementById("info").innerText = "Você clicou no: " + imovel;
+</script>
+
+</body>
+</html>

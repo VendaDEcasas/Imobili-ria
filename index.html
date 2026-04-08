@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aluguel de Imóveis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🏠 Encontre seu imóvel</h1>
+<img src="logo.png" class="logo">
+<h1>Meu Imóveis</h1>
+<input type="text" id="busca" placeholder="Buscar cidade...">
+
+<div class="container">
+
+    <div class="card" data-cidade="sao paulo">
+        <img src="casa1.jpg">
+        <h2>Casa em São Paulo</h2>
+        <p>R$ 1500</p>
+        <button onclick="verDetalhe('casa1')">Ver mais</button>
+    </div>
+
+    <div class="card" data-cidade="rio">
+        <img src="casa2.jpg">
+        <h2>Apartamento no Rio</h2>
+        <p>R$ 2000</p>
+        <button onclick="verDetalhe('casa2')">Ver mais</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
